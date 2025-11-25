@@ -1,0 +1,89 @@
+% One Page Resume for Praveenkumar
+\documentclass[letterpaper,11pt]{article}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage{marvosym} % for email symbol
+\usepackage{fontawesome5} % for LinkedIn and GitHub symbols
+\usepackage[hidelinks]{hyperref} % for clickable links
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt plus 2pt minus 2pt}{4pt} % reduce spacing
+
+\begin{document}
+
+%-------------------------------------------------------------------------------
+% HEADING INFORMATION
+%-------------------------------------------------------------------------------
+\begin{center}
+    {\Huge \textbf{PRAVEENKUMAR B}} \\[6pt]
+    DOB: 05-09-2005 \\[4pt]
+    M. Palanisamy Nagar, Vellakovil \\[4pt]
+    Contact: 9500345623 \ ; \ \Letter \ 
+\href{mailto:praveenkumarsfw@gmail.com}{praveenkumarsfw@gmail.com} \ ; \ 
+    \faLinkedin \ \href{https://www.linkedin.com/in/praveen-kumar-a041702a3}{praveen-kumar-a041702a3} \ ; \ 
+    \faGithub \ \href{https://github.com/Praveen827}{Praveen827}
+\end{center}
+
+%-------------------------------------------------------------------------------
+% CAREER OBJECTIVE
+%-------------------------------------------------------------------------------
+\section*{Career Objective}
+Aspiring Electrical and Electronics Engineer with strong foundation in programming, circuit fundamentals, and problem-solving. Skilled in Java, C, C++, HTML, and JavaScript, with hands-on experience in database management and cloud hosting. Interested in software development, embedded systems, and cloud-based applications.
+
+%-------------------------------------------------------------------------------
+% EDUCATION
+%-------------------------------------------------------------------------------
+\section*{Education}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Higher Secondary Certificate (HSC)} \\
+    Kongu Vellalar Matric Higher Secondary School, Vellakovil \hfill 
+
+    \item \textbf{Bachelor of Engineering (B.E.), Electrical and Electronics Engineering (EEE)} \\
+    Karpagam Institute of Technology, Coimbatore \hfill 
+\end{itemize}
+
+%-------------------------------------------------------------------------------
+% TECHNICAL SKILLS
+%-------------------------------------------------------------------------------
+\section*{Technical Skills}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Programming Languages:} Java, C, C++
+    \item \textbf{Web:} HTML, CSS, JavaScript
+    \item \textbf{Databases:} SQL (DBMS)
+    \item \textbf{cloud :}  AWS
+\end{itemize}
+
+%-------------------------------------------------------------------------------
+% PROJECTS
+%-------------------------------------------------------------------------------
+\section*{Projects}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Engineering Cutoff Calculator} \emph{(HTML, CSS, JavaScript)} – Built a responsive web app to calculate engineering admission cutoff with real-time results.
+    \item \textbf{Event Management System} \emph{(DBMS)} – Designed relational tables and queries for events, attendees, and registrations with CRUD operations.
+    \item \textbf{Cloud-Hosted Live Clock Website} \emph{(AWS S3, JavaScript)} – Deployed a static site on S3 featuring a digital clock displaying current time, date, and seconds.
+\end{itemize}
+
+%-------------------------------------------------------------------------------
+% CERTIFICATIONS & ACHIEVEMENTS
+%-------------------------------------------------------------------------------
+\section*{Certifications \& Achievements}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{III-Prize} – Tamil Elocution Competition (Kalaignar Centenary Speech Competition)
+    \item \textbf{NPTEL Certification : } Data Structures and Algorithms (Score: 51\%)
+    \item \textbf{HACKERRANK Certification : }SQL Basics 
+    \item \textbf{ AWS Certified Cloud Practitioner :} AWS CLF-C02
+\end{itemize}
+
+%-------------------------------------------------------------------------------
+% ADDITIONAL INFORMATION
+%-------------------------------------------------------------------------------
+\section*{Additional Information}
+\begin{itemize}[leftmargin=*]
+    \item Strong problem-solving and analytical skills.
+    \item Good communication and leadership qualities demonstrated through competitions.
+     \item Recognized for good elocution skills in Tamil.
+\end{itemize}
+
+\end{document}
